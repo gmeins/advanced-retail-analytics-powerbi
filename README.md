@@ -33,19 +33,19 @@ The underlying architecture utilizes a highly optimized **Star Schema**:
 
 ### 1. Executive Dashboard
 Provides a macro-level view of the business's health, allowing C-suite executives to monitor top-line revenue, overall profit margins, and year-over-year trends.
-![Executive Dashboard](./Excecutive%20dashboard.png)
+![Executive Dashboard](catches/Excecutive%20dashboard.png)
 
 ### 2. Customer Dashboard
 Analyzes purchasing behavior across different consumer segments and regions, helping marketing teams identify high-value clients and geographic hotspots.
-![Customer Dashboard](./Customer%20dashboard.png)
+![Customer Dashboard](catches/Customer%20dashboard.png)
 
 ### 3. Product Dashboard
 Evaluates the catalog's performance by tracking which products and categories are driving revenue and which are causing profit leaks.
-![Product Dashboard](./Product%20dashboard.png)
+![Product Dashboard](catches/Product%20dashboard.png)
 
 ### 4. Diagnostic Drill-Through Dashboard (Advanced Feature)
 This specialized page demonstrates advanced Power BI interactivity. Users can right-click on specific data points (e.g., an underperforming region or a highly profitable product) from the other dashboards and "drill through" to this page to see the granular, underlying factors driving that specific metric.
-![Diagnostic Drill-Through](./Diagnostic%20drill%20throught%20dashboard.png)
+![Diagnostic Drill-Through](catches/Diagnostic%20drill%20throught%20dashboard.png)
 
 ---
 
