@@ -1,8 +1,8 @@
-# Advanced Retail Analytics & Diagnostic Dashboards 📊🔎
+# Advanced Retail Analytics & Diagnostic Dashboards 
 
 This project is an advanced Business Intelligence solution developed in **Power BI**. Building upon standard reporting, this project introduces deep-dive diagnostic capabilities using drill-through functionalities. It is designed to take raw transactional data and transform it into actionable, multi-layered insights for different levels of business stakeholders.
 
-## 👤 Author & Group Information
+##  Author & Group Information
 * **Name:** German Eduardo Meins Aguila
 * **Student ID:** NF1028738
 * **Group:** 5
@@ -10,7 +10,7 @@ This project is an advanced Business Intelligence solution developed in **Power 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ### Power BI & Visuals
 * **`Group5_Assn2.pbix`**: The main Power BI Desktop file containing the complete data model, ETL steps, DAX measures, and all report pages.
@@ -29,7 +29,7 @@ The underlying architecture utilizes a highly optimized **Star Schema**:
 
 ---
 
-## 🚀 Key Dashboards & Features
+##  Key Dashboards & Features
 
 ### 1. Executive Dashboard
 Provides a macro-level view of the business's health, allowing C-suite executives to monitor top-line revenue, overall profit margins, and year-over-year trends.
@@ -49,7 +49,7 @@ This specialized page demonstrates advanced Power BI interactivity. Users can ri
 
 ---
 
-## 📋 Requirements & Setup
+## Requirements & Setup
 
 To explore the interactive dashboards:
 
